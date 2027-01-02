@@ -47,7 +47,7 @@
 
 All unused items are in this box
 
-## Bx-5 — Box Small (stored inside Bx-3)
+## Bx-5 — Box Small (stored inside Bx-6)
 
 | Item                       | Label     | Category   |
 | -------------------------- | --------- | ---------- |
