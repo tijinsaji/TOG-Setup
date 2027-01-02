@@ -10,6 +10,5 @@ This wiki documents the technical setup systems used at our church. Use the navi
 * **Stage Setup** — Banners and extension cords
 * **Network / IT** — Laptop and Modem
 * Storage — Boxes and Bags
-* **General Info** — Other general information
 * Box Contents — List of items in boxes
 
